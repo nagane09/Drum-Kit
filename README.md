@@ -1,4 +1,4 @@
-http://127.0.0.1:3000/c:/Users/Admin/Documents/Drum+Kit+Starting+Files/index.html
+https://luxury-crisp-62c236.netlify.app/
 
 The Above is the link to website.
 
@@ -7,5 +7,5 @@ We can also create sound by pressing the key on keyboard mentioned on the instru
 I have applied HTML,CSS,JavaScript to make this Work.
 
 Hope you like it!!!
-# Drum-Kit
+
 # Drum-Kit
